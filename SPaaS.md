@@ -9,8 +9,8 @@ https://kafka.apache.org/quickstart
 https://medium.com/@areeves9/cassandras-gossip-on-os-x-single-node-installation-of-apache-cassandra-on-mac-634e6729fad6
 
 ### Run the program on your Mac
-* Go to Kafka folder, start a zookeeper \n
-_bin/zookeeper-server-start.sh config/zookeeper.properties_
+* Go to Kafka folder, start a zookeeper 
+    _bin/zookeeper-server-start.sh config/zookeeper.properties_
 
 * Start Kafka server
 _bin/kafka-server-start.sh config/server.properties_
