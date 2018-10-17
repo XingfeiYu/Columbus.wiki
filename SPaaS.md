@@ -10,7 +10,7 @@ https://medium.com/@areeves9/cassandras-gossip-on-os-x-single-node-installation-
 
 ### Run the program on your Mac
 * Go to Kafka folder, start a zookeeper 
-    _bin/zookeeper-server-start.sh config/zookeeper.properties_
+_bin/zookeeper-server-start.sh config/zookeeper.properties_
 
 * Start Kafka server
 _bin/kafka-server-start.sh config/server.properties_
